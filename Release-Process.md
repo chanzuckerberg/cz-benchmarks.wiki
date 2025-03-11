@@ -20,4 +20,19 @@ File: `conventional-commits.yml`
 File: `release-please.yml`
 The workflow uses the [release-please](https://github.com/googleapis/release-please-action) action configured for Python projects.
 It analyzes commit messages (validated by the conventional commits check) and determines the new version.
-It updates release-related files, such as `CHANGELOG.md`, will create a release pull request with changes to be included in the new versioin, and will automatically push a tag and create a release when the Release PR ([example](https://github.com/chanzuckerberg/cz-benchmarks/pull/79)) gets merged into `main`.
+Actions taken care of by `release-please.yml`:
+- Logs updates in `CHANGELOG.md`
+- Creates a release PR with the changes to be included in the new version
+- Upon merging the release PR ([example](https://github.com/chanzuckerberg/cz-benchmarks/pull/79)), it will automatically push a tag and create a release
+
+## Publishing to PyPi
+File: `publish-pypi.yml`
+After `release-please.yml` finishes publishing a new release, this workflow will be triggered.
+
+This action will:
+- Build `cz-benchmarks` distributable files
+- Publish to TestPyPi with `pypa/gh-action-pypi-publish@release/v1`
+- Confirm the version was published by checking with few seconds `pip index versions --index-url https://test.pypi.org/simple/ cz-benchmarks | grep "Available.*${{ steps.get_version.outputs.VERSION }}"`
+- Install and smoke test the new package 
+
+
