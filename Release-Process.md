@@ -8,6 +8,7 @@ The repository utilizes three primary GitHub workflows to manage the release pro
 
 ## Conventional Commits Validation
 File: `conventional-commits.yml`
+
 * Validates that pull request titles follow the conventional commits format.
 * Ensures that commit messages indicate the type of change (major, minor, patch), which is essential for automated version bumping using Semantic Versioning.
 
@@ -18,6 +19,7 @@ File: `conventional-commits.yml`
 
 ## Automated Release Management
 File: `release-please.yml`
+
 The workflow uses the [release-please](https://github.com/googleapis/release-please-action) action configured for Python projects.
 It analyzes commit messages (validated by the conventional commits check) and determines the new version.
 Actions taken care of by `release-please.yml`:
@@ -27,8 +29,8 @@ Actions taken care of by `release-please.yml`:
 
 ## Publishing to PyPi
 File: `publish-pypi.yml`
-After `release-please.yml` finishes publishing a new release, this workflow will be triggered.
 
+After `release-please.yml` finishes publishing a new release, this workflow will be triggered.
 This action will:
 - Build `cz-benchmarks` distributable files
 - Publish to TestPyPi with `pypa/gh-action-pypi-publish@release/v1`
