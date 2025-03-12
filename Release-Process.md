@@ -5,6 +5,11 @@ The repository utilizes three primary GitHub workflows to manage the release pro
 2. `Automated Release Management`: Uses the release-please action to generate version bumps, update release notes based on commit history, create a Release PR which includes all of the commits to be included in the next release, and create a release upon the merging of the Release PR.
 3. `Publishing to PyPI`: Builds the package and publishes it to TestPyPI (with plans to move to the official PyPI registry) after a new release is published.
 
+Maintainers of cz-benchmarks:
+- To rollout a new version of cz-benchmarks to PyPi, you must first review the changes included in the release PR, approve it, then merge it.
+- This will publish the new version of cz-benchmarks to TestPyPi (smoke check) then PyPi.
+
+
 ## Conventional Commits Validation
 File: `conventional-commits.yml`
 
