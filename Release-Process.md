@@ -2,9 +2,8 @@
 The repository utilizes three primary GitHub workflows to manage the release process:
 
 1. `Conventional Commits Validation`: Ensures that all pull request titles adhere to the conventional commits format.
-2. `Automated Release Management`: Uses the release-please action to generate version bumps and update release notes based on commit history.
-3. `Publishing to PyPI`: Builds the package and publishes it to TestPyPI (with plans to move to the official PyPI registry) after a new release is created.
-
+2. `Automated Release Management`: Uses the release-please action to generate version bumps, update release notes based on commit history, create a Release PR which includes all of the commits to be included in the next release, and create a release upon the merging of the Release PR.
+3. `Publishing to PyPI`: Builds the package and publishes it to TestPyPI (with plans to move to the official PyPI registry) after a new release is published.
 
 ## Conventional Commits Validation
 File: `conventional-commits.yml`
