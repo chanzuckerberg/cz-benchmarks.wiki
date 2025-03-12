@@ -25,10 +25,12 @@ It analyzes commit messages (validated by the conventional commits check) and de
 Actions taken care of by `release-please.yml`:
 - Logs updates in `CHANGELOG.md`
 - Creates a release PR with the changes to be included in the new version
-- Upon merging the release PR ([example](https://github.com/chanzuckerberg/cz-benchmarks/pull/79)), it will automatically push a tag and create a release
+- Upon merging the release PR ([example](https://github.com/chanzuckerberg/cz-benchmarks/pull/79)), it will automatically push a new tag and create a release
 
 ## Publishing to PyPi
 File: `publish-pypi.yml`
+
+Builds and push the new version of cz-benchmarks to TestPyPi and verifies it works. Once the repo goes public, we will release to the real PyPi index
 
 After `release-please.yml` finishes publishing a new release, this workflow will be triggered.
 This action will:
