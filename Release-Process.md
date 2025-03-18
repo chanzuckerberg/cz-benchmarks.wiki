@@ -1,5 +1,3 @@
-# Release Process
-
 ![Screenshot 2025-03-18 at 2 45 40 PM](https://github.com/user-attachments/assets/735d08cb-30d2-41d6-8041-13b751806f13)
 
 The repository utilizes three primary GitHub workflows to manage the release process:
