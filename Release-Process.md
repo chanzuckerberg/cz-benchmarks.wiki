@@ -1,5 +1,7 @@
 # Release Process
 
+![Screenshot 2025-03-18 at 2 45 40 PM](https://github.com/user-attachments/assets/735d08cb-30d2-41d6-8041-13b751806f13)
+
 The repository utilizes three primary GitHub workflows to manage the release process:
 
 1. `Conventional Commits Validation`: Ensures that all pull request titles adhere to the conventional commits format.
@@ -43,6 +45,3 @@ This action will:
 - Publish to TestPyPi with `pypa/gh-action-pypi-publish@release/v1`
 - Confirm the version was published by checking with few seconds `pip index versions --index-url https://test.pypi.org/simple/ cz-benchmarks | grep "Available.*${{ steps.get_version.outputs.VERSION }}"`
 - Install and smoke test the new package 
-
-# Diagram
-![Screenshot 2025-03-18 at 2 45 40 PM](https://github.com/user-attachments/assets/735d08cb-30d2-41d6-8041-13b751806f13)
