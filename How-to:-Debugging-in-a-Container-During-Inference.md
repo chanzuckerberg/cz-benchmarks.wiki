@@ -7,6 +7,9 @@ This guide explains how to use interactive debugging mode with cz-benchmarks con
 - Debug code in real-time
 - Make changes to the codebase without rebuilding
 
+## Build model inference container
+In the project root run `make <model>` to build the docker image ex: `make geneformer`
+
 ## Starting Interactive Mode
 
 ```python
