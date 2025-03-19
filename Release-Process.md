@@ -1,4 +1,4 @@
-![Screenshot 2025-03-18 at 2 45 40 PM](https://github.com/user-attachments/assets/735d08cb-30d2-41d6-8041-13b751806f13)
+<img width="1085" alt="Screenshot 2025-03-19 at 1 30 12 PM" src="https://github.com/user-attachments/assets/3cc3b609-e95b-4e1d-8004-54ec1ac18b6a" />
 
 The repository utilizes three primary GitHub workflows to manage the release process:
 
