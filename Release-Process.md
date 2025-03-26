@@ -15,7 +15,8 @@ Maintainers of cz-benchmarks:
 File: `conventional-commits.yml`
 
 * Validates that pull request titles follow the conventional commits format.
-* Ensures that commit messages indicate the type of change (major, minor, patch), which is essential for automated version bumping using Semantic Versioning.
+* Ensures that commit messages indicate the type of change (major, minor, patch), which is essential for automated version bumping using Semantic Versioning. 
+* This helps dictate what commits get inserted in the CHANGELOG.md
 
 ### How prefixes of PR titles affect the semantic version
 - Commits that start with `feat:` trigger a minor version bump.
