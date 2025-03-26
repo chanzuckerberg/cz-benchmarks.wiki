@@ -22,6 +22,18 @@ File: `conventional-commits.yml`
 - Commits that start with `fix:` trigger a patch version bump.
 - Commits indicating a breaking change (e.g., through `BREAKING CHANGE:` or an exclamation mark like `feat!:`) trigger a major version bump.
 
+### Examples
+| Commit Message                                        | Version Bump |
+|------------------------------------------------------|--------------|
+| `fix: handle null user case`                         | `PATCH`      |
+| `feat: add search filter by date`                    | `MINOR`      |
+| `feat: support nested queries`                       | `MAJOR`      |
+| `BREAKING CHANGE: remove authentication service`     | `MAJOR`      |
+| `refactor: move auth logic to separate module`       | None         |
+| `docs: update API usage section`                     | None         |
+| `chore: upgrade eslint version`                      | None         |
+---
+
 ## Automated Release Management
 File: `release-please.yml`
 
