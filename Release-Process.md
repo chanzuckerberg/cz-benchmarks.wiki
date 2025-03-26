@@ -27,7 +27,7 @@ File: `conventional-commits.yml`
 |------------------------------------------------------|--------------|
 | `fix: handle null user case`                         | `PATCH`      |
 | `feat: add search filter by date`                    | `MINOR`      |
-| `feat: support nested queries`                       | `MAJOR`      |
+| `feat!: support nested queries`                      | `MAJOR`      |
 | `BREAKING CHANGE: remove authentication service`     | `MAJOR`      |
 | `refactor: move auth logic to separate module`       | None         |
 | `docs: update API usage section`                     | None         |
