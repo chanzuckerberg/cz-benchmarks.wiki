@@ -58,3 +58,9 @@ This action will:
 - Publish to TestPyPi with `pypa/gh-action-pypi-publish@release/v1`
 - Confirm the version was published by checking with few seconds `pip index versions --index-url https://test.pypi.org/simple/ cz-benchmarks | grep "Available.*${{ steps.get_version.outputs.VERSION }}"`
 - Install and smoke test the new package 
+
+## Building Model Images
+After `release-please.yml` finishes publishing a new release, this workflow will also be triggered (like `publish-pypy.yml`).
+
+This action will:
+- Build images of the models and push them to a private ECR repo that is publicly readable.
