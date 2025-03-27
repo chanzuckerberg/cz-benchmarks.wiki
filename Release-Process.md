@@ -1,4 +1,6 @@
-<img width="1085" alt="Screenshot 2025-03-19 at 1 30 12 PM" src="https://github.com/user-attachments/assets/3cc3b609-e95b-4e1d-8004-54ec1ac18b6a" />
+# Diagram of Release Workflow
+<img width="1153" alt="Screenshot 2025-03-27 at 9 44 13 AM" src="https://github.com/user-attachments/assets/5488600e-e90c-4bc9-87b7-a34557ede614" />
+
 
 The repository utilizes three primary GitHub workflows to manage the release process:
 
