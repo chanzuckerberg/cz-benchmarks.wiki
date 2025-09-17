@@ -6,7 +6,7 @@
 - [Quick Start Guide](https://github.com/chanzuckerberg/cz-benchmarks/blob/main/docs/source/quick_start.md)
 - [Benchmarking Philosophy](https://github.com/chanzuckerberg/cz-benchmarks/blob/main/docs/source/benchmarking_philosophy.md)
 
-### [Notebook Examples](https://chanzuckerberg.github.io/cz-benchmarks/notebook_examples.html)
+### Notebook Examples
 - [Using cz-benchmarks](https://chanzuckerberg.github.io/cz-benchmarks/examples/using_czbenchmarks.html)
 - [Demonstration of Single-Cell Benchmark Tasks](https://chanzuckerberg.github.io/cz-benchmarks/examples/scvi_all_tasks_benchmark.html)
 - [Model Developer Workflow Example](https://chanzuckerberg.github.io/cz-benchmarks/examples/scvi_model_dev_workflow.html)
