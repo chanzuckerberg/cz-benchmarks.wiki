@@ -14,7 +14,6 @@
 ### Developer Guides
 - [Datasets](https://github.com/chanzuckerberg/cz-benchmarks/blob/main/docs/source/developer_guides/datasets.md)
 - [Metrics](https://github.com/chanzuckerberg/cz-benchmarks/blob/main/docs/source/developer_guides/metrics.md)
-- [Models](https://github.com/chanzuckerberg/cz-benchmarks/blob/main/docs/source/developer_guides/models.md)
 - [Tasks](https://github.com/chanzuckerberg/cz-benchmarks/blob/main/docs/source/developer_guides/tasks.md)
 - [Debugging](https://github.com/chanzuckerberg/cz-benchmarks/blob/main/docs/source/developer_guides/debugging.md)
 - [Writing Test](https://github.com/chanzuckerberg/cz-benchmarks/blob/main/tests/README.md)
