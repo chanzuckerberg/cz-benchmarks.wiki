@@ -7,10 +7,8 @@
 
 ### How-To Guides
 - [Add a Custom Dataset](https://github.com/chanzuckerberg/cz-benchmarks/blob/main/docs/source/how_to_guides/add_custom_dataset.md)
-- [Add a Custom Model](https://github.com/chanzuckerberg/cz-benchmarks/blob/main/docs/source/how_to_guides/add_custom_model.md)
 - [Add a New Metric](https://github.com/chanzuckerberg/cz-benchmarks/blob/main/docs/source/how_to_guides/add_new_metric.md)
 - [Add a New Task](https://github.com/chanzuckerberg/cz-benchmarks/blob/main/docs/source/how_to_guides/add_new_task.md)
-- [Interactive Mode](https://github.com/chanzuckerberg/cz-benchmarks/blob/main/docs/source/how_to_guides/interactive_mode.md)
 - [Visualize Results](https://github.com/chanzuckerberg/cz-benchmarks/blob/main/docs/source/how_to_guides/visualize_results.md)
 
 ### Developer Guides
